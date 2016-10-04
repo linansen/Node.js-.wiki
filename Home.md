@@ -1,0 +1,2 @@
+Welcome to the Node.js- wiki!
+The raw headers as they were received are retained in the rawHeaders property, which is an array of [key, value, key2, value2, ...]. For example, the previous message header object might have a rawHeaders list like the following:
